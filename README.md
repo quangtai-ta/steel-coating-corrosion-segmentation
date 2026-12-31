@@ -1,4 +1,4 @@
-# Coated-Steel Corrosion Segmentation
+# Steel Coating Corrosion Segmentation
 
 **A pixel-annotated image dataset and deep learning benchmark for
 corrosion segmentation in heavy-duty coatings on steel structures.**
@@ -14,7 +14,7 @@ the study:
 coverage-threshold assessment of corrosion segmentation in heavy-duty
 coatings of steel structures."*
 
-The study investigates pixel-level segmentation of visible corrosion on
+The study investigates pixel-level segmentation of visible rust on
 coated steel surfaces using RGB images. It evaluates four semantic
 segmentation models under specimen-level cross-validation and two
 out-of-distribution evaluation protocols: leave-one-coating-out (LOCO)
@@ -22,19 +22,15 @@ and leave-one-defect-level-out (LODO).
 
 The dataset contains **526 images from 20 physical specimens and four
 coating systems**, with pixel-level annotations and specimen-level
-traceability. It includes 506 corrosion-containing images and 20
+traceability. It includes 506 rust-containing images and 20
 background-only images.
 
 ## Dataset
 
 ### Dataset composition
 
-The dataset was collected from 20 coated-steel specimens representing
-four heavy-duty coating systems, with five specimens per coating system.
 
 Coating system     Code   Number of specimens
-
-\---
 
 Fluorocarbon         1F                     5
 Urethane             2U                     5
@@ -42,18 +38,6 @@ Polysiloxane         3S                     5
 Ceramic              4C                     5
 **Total**                              **20**
 
-The image dataset consists of:
-
-* **526 RGB images** in total
-* **506 corrosion-containing images**
-* **20 background-only images**
-* Pixel-level corrosion annotations
-* Specimen-level identifiers to support specimen-independent data
-partitioning
-
-The annotations represent visible rust regions on coated steel surfaces,
-following the annotation criteria described in the associated
-manuscript.
 
 ### Dataset access
 
@@ -69,7 +53,7 @@ annotations, and associated materials.
 
 Four segmentation architectures were evaluated:
 
-* **SegFormer** with a MiT-B0 encoder
+* **SegFormer** with a MiT-B0 backbone
 * **U-Net++** with a MobileNetV2 backbone
 * **DeepLabV3+** with a MobileNetV2 backbone
 * **Mask2Former** with a Swin-Tiny backbone
@@ -140,20 +124,4 @@ Specimen-level identifiers are retained to support data partitioning
 without mixing images from the same physical specimen across subsets.
 The manuscript describes the training procedures, evaluation protocols,
 metric definitions, and statistical analyses.
-
-Please cite the associated publication when using this dataset or code
-in academic work.
-
-## Citation
-
-If you use this dataset or the associated code, please cite the
-following study:
-
-> Ta, Q. T., Huh, J., Le, C. P. V., Huynh, T.-C., Lee, S.-H., \& Kim,
-> I.-T. "Beyond in-domain accuracy: Cross-coating generalization and
-> coverage-threshold assessment of corrosion segmentation in heavy-duty
-> coatings of steel structures." \\\[Publication details to be added after
-> publication.\\]
-
-## 
 
