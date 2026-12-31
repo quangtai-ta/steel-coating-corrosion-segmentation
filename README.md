@@ -30,24 +30,13 @@ background-only images.
 ### Dataset composition
 
 
-Coating system     Code   Number of specimens
-
-Fluorocarbon         1F                     5
-Urethane             2U                     5
-Polysiloxane         3S                     5
-Ceramic              4C                     5
-**Total**                              **20**
-
-
-### Dataset access
-
-The dataset is available in this repository:
-
-[GitHub
-repository](https://github.com/quangtai-ta/steel-coating-corrosion-segmentation)
-
-Please refer to the repository files for the available image data,
-annotations, and associated materials.
+| Coating system | Code | Number of specimens |
+|:---------------|:----:|--------------------:|
+| Fluorocarbon   | 1F   | 5                   |
+| Urethane       | 2U   | 5                   |
+| Polysiloxane   | 3S   | 5                   |
+| Ceramic        | 4C   | 5                   |
+| **Total**      |      | **20**              |
 
 ## Evaluated models
 
